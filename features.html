@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Walkie Talkie — Features</title>
+    <meta name="description" content="All the goodies packed into the Walkie Talkie demo site: animations, dark mode, push-to-talk, and more." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script>!function(){try{var t=localStorage.getItem("theme")||"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){}}();</script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="index.html">
+          <span class="brand-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8l10-5 10 5v6l-10 5-10-5z"></path><path d="M6 10l6 3 6-3"></path><path d="M6 14l6 3 6-3"></path></svg>
+          </span>
+          Walkie Talkie
+        </a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="features.html">Features</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="themes.html">Themes</a>
+          <a href="packs.html">Packs</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+          </button>
+          <button id="menuToggle" class="icon-btn menu-btn" aria-label="Menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="reveal">
+            <div class="chip">What you get</div>
+            <h1 class="headline">Beautiful UI, smooth motion, and fun interactions</h1>
+            <p class="subhead">This feature tour highlights the animations and enhancements available throughout the site. Everything is mobile-friendly and theme-aware.</p>
+            <div class="cta">
+              <a class="btn btn-primary" href="index.html#ptt">Try Push-to-Talk</a>
+              <a class="btn btn-ghost" href="#grid">Explore the list</a>
+            </div>
+          </div>
+          <div class="hero-art reveal">
+            <div class="blob one"></div>
+            <div class="blob two"></div>
+            <div class="grid" style="position: relative; z-index: 1;">
+              <div class="card">
+                <div class="card-title">Scroll reveals</div>
+                <p class="card-text">Elements fade and slide in as you scroll.</p>
+              </div>
+              <div class="card">
+                <div class="card-title">Dark / Light mode</div>
+                <p class="card-text">Persisted preference, instantly toggled.</p>
+              </div>
+              <div class="card">
+                <div class="card-title">Page transitions</div>
+                <p class="card-text">Subtle animated overlay on navigation.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="grid">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Feature grid</h2>
+            <div class="section-sub">Hover cards for micro-interactions</div>
+          </div>
+          <div class="grid list">
+            <div class="card reveal">
+              <div class="card-title">Responsive layout</div>
+              <p class="card-text">Looks great on phones, tablets, and desktops.</p>
+            </div>
+            <div class="card reveal">
+              <div class="card-title">Push-to-Talk demo</div>
+              <p class="card-text">Hold the big button to record, release to send.</p>
+            </div>
+            <div class="card reveal">
+              <div class="card-title">Channel switching</div>
+              <p class="card-text">Organize messages by topic locally.</p>
+            </div>
+            <div class="card reveal">
+              <div class="card-title">Smooth anchors</div>
+              <p class="card-text">Jump to sections with smooth scroll.</p>
+            </div>
+            <div class="card reveal">
+              <div class="card-title">Toast messages</div>
+              <p class="card-text">Clean feedback for user actions.</p>
+            </div>
+            <div class="card reveal">
+              <div class="card-title">Modern aesthetic</div>
+              <p class="card-text">Subtle glass, gradients, and motion.</p>
+            </div>
+          </div>
+          <div class="section-header" style="margin-top:20px;">
+            <h2 class="section-title">More details</h2>
+            <div class="section-sub">Everything included in this demo</div>
+          </div>
+          <div class="grid list">
+            <div class="card reveal"><div class="card-title">Push-to-Talk</div><p class="card-text">Hold to record, release to send; spacebar on desktop.</p></div>
+            <div class="card reveal"><div class="card-title">Channels</div><p class="card-text">Add/switch channels, favorites, mute, unread badges.</p></div>
+            <div class="card reveal"><div class="card-title">Invites</div><p class="card-text">Share a QR link to join a channel.</p></div>
+            <div class="card reveal"><div class="card-title">Settings</div><p class="card-text">Profile, dark/light, theme pack, emoji/sound packs, drive mode.</p></div>
+            <div class="card reveal"><div class="card-title">Pro</div><p class="card-text">Neon theme, sound packs, longer clips (toggle for demo).</p></div>
+            <div class="card reveal"><div class="card-title">Web polish</div><p class="card-text">Parallax hero, scroll reveals, page transitions, toasts.</p></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© <span id="y"></span> Walkie Talkie demo</div>
+    </footer>
+
+    <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
+
+

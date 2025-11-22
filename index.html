@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Walkie Talkie — Real‑time Push‑to‑Talk</title>
+    <meta name="description" content="A sleek multi-page demo with push-to-talk, animations, dark mode, and more." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script>!function(){try{var t=localStorage.getItem("theme")||"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){}}();</script>
+</head>
+<body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="index.html">
+          <span class="brand-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8l10-5 10 5v6l-10 5-10-5z"></path><path d="M6 10l6 3 6-3"></path><path d="M6 14l6 3 6-3"></path></svg>
+          </span>
+          Walkie Talkie
+        </a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="features.html">Features</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="themes.html">Themes</a>
+          <a href="packs.html">Packs</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+          </button>
+          <button id="menuToggle" class="icon-btn menu-btn" aria-label="Menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+  </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="reveal">
+            <div class="chip">Say it fast</div>
+            <h1 class="headline">Push‑to‑Talk for the web</h1>
+            <p class="subhead">A modern, animated experience with an offline demo. Hold to record, release to send, switch channels, and enjoy the vibes in dark or light mode.</p>
+            <div class="cta">
+              <a class="btn btn-primary" href="#ptt">Try it now</a>
+              <a class="btn" href="features.html">Explore features</a>
+            </div>
+          </div>
+          <div class="hero-art reveal">
+            <div class="blob one"></div>
+            <div class="blob two"></div>
+            <div class="grid" style="position: relative; z-index: 1;">
+              <div class="card">
+                <div class="card-title">Hold to speak</div>
+                <p class="card-text">Spacebar works too for desktop.</p>
+              </div>
+              <div class="card">
+                <div class="card-title">Local channels</div>
+                <p class="card-text">General, Support, and Random.</p>
+              </div>
+              <div class="card">
+                <div class="card-title">Clean UI</div>
+                <p class="card-text">Subtle glass and gradients.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="ptt">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Push‑to‑Talk Demo</h2>
+            <div class="section-sub">Client‑side only (no server)</div>
+          </div>
+          <div class="ptt-wrap">
+            <div class="ptt-panel">
+              <div class="ptt-controls">
+                <select id="channelSelect" class="select">
+                  <option>General</option>
+                  <option>Support</option>
+                  <option>Random</option>
+                </select>
+                <input id="username" class="input" placeholder="Your name" />
+                <button id="saveUser" class="btn">Save</button>
+                <span class="section-sub">Hold the big red button or press Space</span>
+              </div>
+              <div style="display:flex; gap:12px; align-items:center; justify-content:center; padding: 12px 0 2px;">
+                <button id="pttButton" class="ptt-button">Hold</button>
+              </div>
+            </div>
+            <div class="ptt-panel">
+              <div class="section-sub" style="margin-bottom:8px;">Messages</div>
+              <div id="messages" class="messages"></div>
+            </div>
+          </div>
+  </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="grid">
+            <div class="card reveal">
+              <div class="card-title">Dark / Light</div>
+              <p class="card-text">Toggle from the top-right button. Preference is saved.</p>
+            </div>
+            <div class="card reveal">
+              <div class="card-title">Motion</div>
+              <p class="card-text">Subtle float, pulse, and page transitions.</p>
+            </div>
+            <div class="card reveal">
+              <div class="card-title">Contact</div>
+              <p class="card-text">A polished form that validates and saves a draft.</p>
+            </div>
+    </div>
+  </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">How it works</h2>
+            <div class="section-sub">Three simple steps to talk instantly</div>
+          </div>
+          <div class="grid">
+            <div class="card reveal">
+              <div class="card-title">1) Pick a channel</div>
+              <p class="card-text">Create or join a topic channel like General, Support, or a team room.</p>
+            </div>
+            <div class="card reveal">
+              <div class="card-title">2) Hold to talk</div>
+              <p class="card-text">Press and hold the big red button (or Spacebar) to record your voice.</p>
+            </div>
+            <div class="card reveal">
+              <div class="card-title">3) Release to send</div>
+              <p class="card-text">Your voice clip appears in the channel. Tap to play; long‑press to share.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Use cases</h2>
+            <div class="section-sub">Where Push‑to‑Talk shines</div>
+          </div>
+          <div class="grid">
+            <div class="card reveal">
+              <div class="card-title">Field teams</div>
+              <p class="card-text">Low‑friction comms for logistics, events, and on‑site coordination.</p>
+            </div>
+            <div class="card reveal">
+              <div class="card-title">Gaming squads</div>
+              <p class="card-text">Quick callouts without full calls; perfect for casual groups.</p>
+            </div>
+            <div class="card reveal">
+              <div class="card-title">Friends & family</div>
+              <p class="card-text">Drop‑in voice notes that feel live and fun.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">What people say</h2>
+            <div class="section-sub">Short quotes from happy users</div>
+          </div>
+          <div class="grid">
+            <div class="card reveal"><div class="card-title">“So fast!”</div><p class="card-text">Push‑to‑Talk is the quickest way to sync my crew.</p></div>
+            <div class="card reveal"><div class="card-title">“Great in the car”</div><p class="card-text">Drive mode + big PTT is perfect for road trips.</p></div>
+            <div class="card reveal"><div class="card-title">“Love the themes”</div><p class="card-text">Neon theme and sound packs make it feel premium.</p></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© <span id="y"></span> Walkie Talkie demo</div>
+    </footer>
+
+    <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/walkie.js"></script>
+</body>
+</html>

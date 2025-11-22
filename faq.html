@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Walkie Talkie — FAQ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script>!function(){try{var t=localStorage.getItem("theme")||"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){}}();</script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="index.html">
+          <span class="brand-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8l10-5 10 5v6l-10 5-10-5z"></path><path d="M6 10l6 3 6-3"></path><path d="M6 14l6 3 6-3"></path></svg>
+          </span>
+          Walkie Talkie
+        </a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="features.html">Features</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="themes.html">Themes</a>
+          <a href="packs.html">Packs</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+          </button>
+          <button id="menuToggle" class="icon-btn menu-btn" aria-label="Menu">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h1 class="section-title">Frequently asked questions</h1>
+          </div>
+          <div class="grid list">
+            <div class="card reveal">
+              <div class="card-title">Is this real-time?</div>
+              <p class="card-text">The demo is offline/local. Pro/Team adds networked real-time via WebRTC.</p>
+            </div>
+            <div class="card reveal">
+              <div class="card-title">Do you record audio?</div>
+              <p class="card-text">Local only in this demo. Team plan adds cloud archive with retention controls.</p>
+            </div>
+            <div class="card reveal">
+              <div class="card-title">Which devices are supported?</div>
+              <p class="card-text">iOS and Android. Headsets and car mode supported.</p>
+            </div>
+            <div class="card reveal">
+              <div class="card-title">What is Pro?</div>
+              <p class="card-text">Longer clips, neon theme, sound packs, favorites, mute controls.</p>
+            </div>
+            <div class="card reveal">
+              <div class="card-title">How do invites work?</div>
+              <p class="card-text">Generate a QR link from the Channels screen and share it with your friends.</p>
+            </div>
+            <div class="card reveal">
+              <div class="card-title">Privacy</div>
+              <p class="card-text">No tracking in the demo site; mobile stores locally. See Privacy page for details.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© <span id="y"></span> Walkie Talkie demo • <a href="privacy.html">Privacy</a> • <a href="terms.html">Terms</a></div>
+    </footer>
+
+    <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
+
+
